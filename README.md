@@ -84,9 +84,8 @@ regional disparities, and sector-wise contributions to total energy sold.
 
 ## 👨‍💻 Author
 
-**[Your Name]**
-MCA Final Semester Project
-[Your College Name] | [Year]
+**AKASH**
+
 
 ---
 
